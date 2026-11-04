@@ -4,7 +4,17 @@ Dimidium is a standard-looking terminal color scheme, adjusted to have uniform v
 
 It aims to be a solid default for terminals.
 
-📣 **News:** Dimidium is now built into [Windows Terminal](https://aka.ms/terminal) (since [v1.23.12681.0](https://github.com/microsoft/terminal/discussions/19384)). 🥳
+## News
+
+
+![Dimidium Light in development preview](img/light-indev.png)  
+Dimidium Light is in development. Please leave your feeling and opinion about the Light variant [here](https://github.com/dofuuz/dimidium/issues/5).  
+[More Dimidium Light preview](https://html-preview.github.io/?url=https://github.com/dofuuz/dimidium/blob/light/preview/tty-preview-nobold.html) 🔍
+
+Dimidium is now built into [Windows Terminal](https://aka.ms/terminal) (since [v1.23.12681.0](https://github.com/microsoft/terminal/discussions/19384)). 🥳
+
+
+## Previews
 
 ![palette](img/palette.png)
 
